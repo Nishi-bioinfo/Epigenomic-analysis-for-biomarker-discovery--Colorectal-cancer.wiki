@@ -1,0 +1,45 @@
+Here is a list of key genes commonly involved in colorectal cancer:
+
+APC
+
+TP53
+
+KRAS
+
+BRAF
+
+PIK3CA
+
+SMAD4
+
+SMAD2
+
+DCC
+
+TGFBR2
+
+FBXW7
+
+NRAS
+
+MSH2
+
+MSH6
+
+MLH1
+
+PMS2
+
+EPCAM
+
+ These genes are frequently altered by mutations, deletions, or epigenetic changes, and play critical roles in tumorigenesis, cell cycle regulation, DNA repair, and signaling pathways such as Wnt and TGF-β. The inactivation of tumor suppressors like APC, TP53, SMAD4, and DCC, and the activation of oncogenes like KRAS, BRAF, and PIK3CA, are fundamental genetic events in the development and progression of colorectal cancer.
+
+Summary of genetic progression:
+
+1. Initiation: APC mutations occur early, leading to adenoma formation.
+
+2. Progression: KRAS mutations help push adenomas toward more advanced precancerous lesions (intermediate adenomas). BRAF and PIK3CA mutations may also appear.
+
+3. Malignant transformation: TP53 and SMAD4 inactivation are late events, supporting carcinoma formation and invasiveness.
+
+These driver events are the core of the classic “Vogelstein model” of colorectal tumorigenesis, where accumulation of several mutations is required for full malignancy.
