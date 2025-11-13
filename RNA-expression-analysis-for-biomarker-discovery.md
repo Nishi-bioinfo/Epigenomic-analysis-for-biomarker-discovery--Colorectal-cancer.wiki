@@ -21,4 +21,7 @@ Promising biomarkers undergo validation using techniques like quantitative real-
 7. Clinical Correlation and Utility:
 Expression levels of biomarkers correlate with clinical parameters such as tumor stage, metastasis, and patient survival. This enables their use for early diagnosis, prognosis, and even predicting therapy response.
 
+   <img width="316" height="455" alt="image" src="https://github.com/user-attachments/assets/ba19b488-1597-4331-a8fe-25f40ae41e47" />
+
+
 Through this integrative approach combining high-throughput RNA expression profiling with bioinformatics and experimental validation, researchers discover reliable CRC biomarkers that can improve screening, diagnosis, and personalized treatment strategies. These biomarkers reflect the underlying molecular changes driving colorectal tumor formation and progression, thus offering valuable targets for clinical application
