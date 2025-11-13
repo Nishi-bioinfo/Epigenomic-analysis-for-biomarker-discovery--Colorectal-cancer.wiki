@@ -12,25 +12,25 @@ PIK3CA- Frequently mutated in advanced disease; leads to activation of PI3K/AKT�
 
 SMAD4- Involved later in tumor progression; affects TGF-β signaling
 
-SMAD2
+SMAD2- Transduces signals for cell differentiation via TGF-β.
 
-DCC
+DCC- Functions as a tumor suppressor in cell adhesion
 
-TGFBR2
+TGFBR2- Transduces TGF-β signals for cell cycle control.
 
-FBXW7
+FBXW7- Ubiquitinates proteins to regulate cell division
 
-NRAS
+NRAS- Regulates cell growth through RAS/MAPK signaling.
 
-MSH2
+MSH2- Play central roles in DNA mismatch repair, maintaining genomic stability. 
 
-MSH6
+MSH6- Play central roles in DNA mismatch repair, maintaining genomic stability. 
 
-MLH1
+MLH1- Play central roles in DNA mismatch repair, maintaining genomic stability. 
 
-PMS2
+PMS2- Play central roles in DNA mismatch repair, maintaining genomic stability. 
 
-EPCAM
+EPCAM- Play central roles in DNA mismatch repair, maintaining genomic stability. 
 
  These genes are frequently altered by mutations, deletions, or epigenetic changes, and play critical roles in tumorigenesis, cell cycle regulation, DNA repair, and signaling pathways such as Wnt and TGF-β. The inactivation of tumor suppressors like APC, TP53, SMAD4, and DCC, and the activation of oncogenes like KRAS, BRAF, and PIK3CA, are fundamental genetic events in the development and progression of colorectal cancer.
 
