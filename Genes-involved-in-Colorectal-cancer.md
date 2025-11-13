@@ -1,16 +1,16 @@
 Here is a list of key genes commonly involved in colorectal cancer:
 
-APC
+APC- Frequently the first mutation; causes abnormal cell growth via Wnt pathway disruption.
 
-TP53
+TP53- Inactivation occurs during transition from adenoma to carcinoma; loss of DNA repair/apoptosis
 
-KRAS
+KRAS- Activating mutations drive adenoma-to-carcinoma transition; promotes cell proliferation
 
-BRAF
+BRAF- Mutations often co-occur with MSI; activate MAPK pathway
 
-PIK3CA
+PIK3CA- Frequently mutated in advanced disease; leads to activation of PI3K/AKT pathway
 
-SMAD4
+SMAD4- Involved later in tumor progression; affects TGF-β signaling
 
 SMAD2
 
