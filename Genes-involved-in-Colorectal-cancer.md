@@ -34,6 +34,12 @@ EPCAM- Play central roles in DNA mismatch repair, maintaining genomic stability
 
  These genes are frequently altered by mutations, deletions, or epigenetic changes, and play critical roles in tumorigenesis, cell cycle regulation, DNA repair, and signaling pathways such as Wnt and TGF-β. The inactivation of tumor suppressors like APC, TP53, SMAD4, and DCC, and the activation of oncogenes like KRAS, BRAF, and PIK3CA, are fundamental genetic events in the development and progression of colorectal cancer.
 
+
+<img width="1178" height="342" alt="image" src="https://github.com/user-attachments/assets/33e3e287-cfba-419f-adc9-46c52226cb20" />
+
+<img width="1403" height="426" alt="image" src="https://github.com/user-attachments/assets/a2ab4e53-fa31-492d-9035-ee58a0292bc3" />
+
+
 Summary of genetic progression:
 
 1. Initiation: APC mutations occur early, leading to adenoma formation.
